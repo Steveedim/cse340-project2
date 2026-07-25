@@ -41,4 +41,4 @@ Content-Type: application/json
 }
 
 ### Delete a movie by ID
-DELETE http://localhost:3000/movies/REPLACE_WITH_ID
+DELETE http://localhost:3000/movies/6a653eadbce7cde89d197ce4

@@ -9,7 +9,6 @@ const swaggerSpec = require('./swagger');
 app.use(cors());
 app.use(express.json());
 
-// Dynamically set the server URL for Swagger docs
 app.use('/api-docs', (req, res, next) => {
   swaggerSpec.servers = [
     { url: `${req.protocol}://${req.get('host')}` }
@@ -21,6 +20,17 @@ app.use('/movies', require('./routes/movies'));
 
 app.get('/', (req, res) => {
   res.send('Hello world');
+});
+
+// 404 handler for unmatched routes
+app.use((req, res) => {
+  res.status(404).json({ error: 'Route not found' });
+});
+
+// Global error handler
+app.use((err, req, res, next) => {
+  console.error(err.stack);
+  res.status(500).json({ error: 'Something went wrong on the server' });
 });
 
 const port = process.env.PORT || 3000;

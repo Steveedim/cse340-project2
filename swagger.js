@@ -9,7 +9,8 @@ const options = {
       description: 'REST API for managing movies'
     },
     servers: [
-      { url: 'http://localhost:3000' }
+      { url: 'http://localhost:3000' },
+      { url: 'cse340-project2-c73g.onrender.com' }
     ]
   },
   apis: ['./routes/*.js']

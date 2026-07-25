@@ -1,0 +1,32 @@
+### Get all actors
+GET http://localhost:3000/actors
+
+### Get a single actor by ID
+GET http://localhost:3000/actors/REPLACE_WITH_ID
+
+### Create a new actor
+POST http://localhost:3000/actors
+Content-Type: application/json
+
+{
+  "firstName": "Leonardo",
+  "lastName": "DiCaprio",
+  "birthYear": 1974,
+  "nationality": "American",
+  "knownFor": "Inception"
+}
+
+### Update an actor by ID
+PUT http://localhost:3000/actors/REPLACE_WITH_ID
+Content-Type: application/json
+
+{
+  "firstName": "Leonardo",
+  "lastName": "DiCaprio",
+  "birthYear": 1974,
+  "nationality": "American",
+  "knownFor": "Titanic"
+}
+
+### Delete an actor by ID
+DELETE http://localhost:3000/actors/REPLACE_WITH_ID

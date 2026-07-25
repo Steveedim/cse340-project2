@@ -17,6 +17,7 @@ app.use('/api-docs', (req, res, next) => {
 }, swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.use('/movies', require('./routes/movies'));
+app.use('/actors', require('./routes/actors'));
 
 app.get('/', (req, res) => {
   res.send('Hello world');

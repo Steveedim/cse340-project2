@@ -1,0 +1,44 @@
+### Get all movies
+GET http://localhost:3000/movies
+
+### Get a single movie by ID
+GET http://localhost:3000/movies/REPLACE_WITH_ID
+
+### Create a new movie
+POST http://localhost:3000/movies
+Content-Type: application/json
+
+{
+  "title": "Inception",
+  "director": "Christopher Nolan",
+  "releaseYear": 2010,
+  "genre": "Sci-Fi",
+  "rating": 8.8
+}
+
+### Create another movie
+POST http://localhost:3000/movies
+Content-Type: application/json
+
+{
+  "title": "The Grand Budapest Hotel",
+  "director": "Wes Anderson",
+  "releaseYear": 2014,
+  "genre": "Comedy",
+  "rating": 8.1
+}
+
+### Update a movie by ID
+PUT http://localhost:3000/movies/REPLACE_WITH_ID
+Content-Type: application/json
+
+{
+  "title": "Inception",
+  "director": "Christopher Nolan",
+  "releaseYear": 2010,
+  "genre": "Sci-Fi",
+  "rating": 9.0
+}
+
+### Delete a movie by ID
+DELETE http://localhost:3000/movies/REPLACE_WITH_ID
